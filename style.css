@@ -1,0 +1,37 @@
+body{
+background-color: black;
+
+
+}
+#geral{
+background-color: rgb(54, 95, 95);
+text-align: center;
+align-items: center;
+margin: auto;
+margin-top: 250px;
+margin-left: 600px;
+margin-right: 600px;
+font-family: Arial, Helvetica, sans-serif;
+border-radius: 10px;
+border-style: solid;
+border-color: gray;
+border-width: 3px;
+color: white;
+}
+#resultado{
+color: rgb(235, 235, 235);
+font-size: 20px;
+padding: 20px;
+}
+button{
+border-radius: 15px;
+font-size: 15px;
+margin-top: 20px;
+
+}
+input{
+   border-radius: 20px;
+    height: 20px;
+    width: 200px;
+    font-size: 15px;
+}
